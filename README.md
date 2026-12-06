@@ -10,7 +10,7 @@
 
 **今日随手记**是一个 Obsidian 插件：把微信、Telegram、飞书等 9 个聊天渠道里随手发出的消息、链接和附件，自动整理成 Vault 里的本地 Markdown。没有 AI 中转，没有云端暂存，笔记只留在你的硬盘上。
 
-<p align="center"><img src="https://webp.sadjjk.cn/obsidian-daily-jots/overview.jpg" width="720" alt="今日随手记设置面板 · 概览"></p>
+<p align="center"><img src="https://file.sadjjk.cn/file/obsidian-daily-jots/overview.webp" width="720" alt="今日随手记设置面板 · 概览"></p>
 
 ## 为什么需要它
 
@@ -27,7 +27,7 @@
 2. **随手投喂** —— 在聊天窗口发消息、丢链接、传文件：无链接、无附件的纯文本独立归档到 Messages，当天日记保留摘要与双链；链接被读出正文，聊天附件原样落盘
 3. **长在 Vault 里** —— 每条记录都是带 frontmatter 的 Markdown，媒体本地化进附件目录
 
-<p align="center"><img src="https://webp.sadjjk.cn/obsidian-daily-jots/quick-start.jpg" width="700" alt="三步开始：选择渠道、发送内容、回到 Obsidian"></p>
+<p align="center"><img src="https://file.sadjjk.cn/file/obsidian-daily-jots/quick-start.webp" width="700" alt="三步开始：选择渠道、发送内容、回到 Obsidian"></p>
 
 ## 站在前人的肩膀上
 
@@ -50,7 +50,7 @@
 | Bilibili | 标题、UP 主、日期、统计、标签等结构化信息，支持 `b23.tv` 短链 |
 | 更多站点 | 持续打磨中 |
 
-<p align="center"><img src="https://webp.sadjjk.cn/obsidian-daily-jots/community-sources.jpg" width="640" alt="社区媒体来源规则，内置百余站点"></p>
+<p align="center"><img src="https://file.sadjjk.cn/file/obsidian-daily-jots/community-sources.webp" width="640" alt="社区媒体来源规则，内置百余站点"></p>
 
 ### 云文档一键导出
 
@@ -61,7 +61,7 @@
 | 企业微信文档 | 表格 → xlsx、幻灯片 → pptx |
 | WPS | 文档表格 → xlsx |
 
-<p align="center"><img src="https://webp.sadjjk.cn/obsidian-daily-jots/cloud-docs.jpg" width="640" alt="云文档来源与本地会话登录"></p>
+<p align="center"><img src="https://file.sadjjk.cn/file/obsidian-daily-jots/cloud-docs.webp" width="640" alt="云文档来源与本地会话登录"></p>
 
 ### 剪藏卡片墙
 
